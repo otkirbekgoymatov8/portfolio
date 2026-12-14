@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O‘tkirbek Goymatov — Arxitektor-ekspert</title>
+  <meta name="description" content="Arxitektor-ekspert portfolio sayti: turar-joy, jamoat binolari va ichki makon loyihalari.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="container nav__inner">
+    <a href="#top" class="logo"><span class="logo__dot"></span>O‘tkirbek Goymatov</a>
+    <nav class="nav__links" id="menu" aria-label="Asosiy menyu">
+      <a href="#top" class="is-active">Bosh sahifa</a>
+      <a href="#projects">Loyihalar</a>
+      <a href="#experience">Tajriba</a>
+      <a href="#contact">Aloqa</a>
+    </nav>
+    <a href="#contact" class="btn btn--dark nav__cta">Bog‘lanish</a>
+    <button class="burger" id="burger" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero container">
+    <div class="hero__text">
+      <span class="badge"><i></i>Loyihalash uchun ochiqman</span>
+      <h1>Makonni qulay va chiroyli shaklga keltiraman.</h1>
+      <p>Men arxitektor-ekspertman: turar-joy, jamoat binolari va ichki makon loyihalarini g‘oyadan to qurilishgacha olib boraman.</p>
+      <div class="hero__btns">
+        <a href="#projects" class="btn btn--dark">Loyihalarni ko‘rish</a>
+        <!-- CV: assets/cv.pdf qo‘yilgach, shu izohni oching
+<a href="assets/cv.pdf" class="btn btn--outline" download>CV yuklab olish</a>
+-->
+      </div>
+    </div>
+    <div class="hero__visual">
+      <img src="assets/img/hero.png" alt="Zamonaviy turar-joy: chizma va fotosurat aralashmasi" width="1024" height="1280">
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section container" id="projects">
+    <div class="section__head reveal">
+      <div>
+        <span class="eyebrow">Loyihalar</span>
+        <h2>Tanlangan ishlarim</h2>
+      </div>
+      <!-- BARCHASI: barcha loyihalar sahifasi tayyor bo‘lganda oching
+<a href="#" class="btn btn--outline">Barchasi →</a>
+-->
+    </div>
+    <div class="projects">
+      <div class="card reveal">
+        <div class="card__img"><img src="assets/img/project-1.png" alt="Turar-joy majmuasi" loading="lazy"></div>
+        <div class="card__row">
+          <div><h3>Turar-joy majmuasi</h3><p>Toshkent · 2024</p></div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <div class="card__img"><img src="assets/img/project-2.png" alt="Ofis markazi" loading="lazy"></div>
+        <div class="card__row">
+          <div><h3>Ofis markazi</h3><p>Samarqand · 2023</p></div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <div class="card__img"><img src="assets/img/project-3.png" alt="Zamonaviy villa" loading="lazy"></div>
+        <div class="card__row">
+          <div><h3>Zamonaviy villa</h3><p>Buxoro · 2023</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS + EXPERIENCE -->
+  <section class="section container two-col" id="experience">
+    <div class="reveal">
+      <span class="eyebrow">Ko‘nikmalar</span>
+      <h2>Nimalar qila olaman</h2>
+      <ul class="skills">
+        <li>AutoCAD / Revit</li>
+        <li>ArchiCAD</li>
+        <li>3D Max / Lumion</li>
+        <li>Konstruksiya hisobi</li>
+        <li>Loyiha boshqaruvi</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Tajriba</span>
+      <h2>Ish yo‘lim</h2>
+      <ol class="timeline">
+        <li class="is-current"><small>Hozir</small><h3>Arxitektor-ekspert</h3></li>      </ol>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="container contact-wrap" id="contact">
+    <div class="contact reveal">
+      <div class="contact__info">
+        <span class="eyebrow eyebrow--light">Aloqa</span>
+        <h2>Keling, birgalikda yangi loyiha yaratamiz</h2>
+        <p>Loyihangiz haqida yozing — 24 soat ichida javob beraman.</p>
+        <ul>
+          <li><a href="tel:+998935662969">Tel: +998 93 566 29 69</a></li>
+        </ul>
+      </div>
+      <form class="form" id="contact-form" novalidate data-access-key="ec63c9ab-27eb-44ca-8400-e8131b2c1bab">
+        <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="sr-only" for="f-name">Ismingiz</label>
+        <input id="f-name" name="name" type="text" placeholder="Ismingiz" required autocomplete="name">
+        <label class="sr-only" for="f-contact">Email yoki telefon</label>
+        <input id="f-contact" name="contact" type="text" placeholder="Email yoki telefon" required autocomplete="email">
+        <label class="sr-only" for="f-msg">Xabaringiz</label>
+        <textarea id="f-msg" name="message" rows="4" placeholder="Xabaringiz..." required></textarea>
+        <button type="submit" class="btn btn--accent">Yuborish</button>
+        <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer container">
+  <p>© <span id="year">2026</span> O‘tkirbek Goymatov. Barcha huquqlar himoyalangan.</p>
+  <!-- IJTIMOIY TARMOQLAR: haqiqiy havolalarni qo‘yib, izohni oching
+<nav aria-label="Ijtimoiy tarmoqlar">
+    <a href="#">Telegram</a><a href="#">LinkedIn</a><a href="#">Instagram</a><a href="#">Behance</a>
+  </nav>
+-->
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
